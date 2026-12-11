@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.2
+- No change for users. Added tests for the station switches, the stop button and the status sync; GitHub Actions updated.
+
 ## 1.1.1
 - The "Stop radio" switch now stays on while the radio is stopped and turns off when any station plays, instead of springing back to off. Pressing it stops whatever is playing.
 
